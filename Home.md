@@ -40,7 +40,7 @@ If you are interested in getting a preview of what the MIPS Reduction index woul
 
 # Release notes
 
-N\/A
+1.0.3 Metric ID 5124 is deleted.
 
 # _com.castsoftware.labs.mips-redux_ technology support
 
@@ -54,9 +54,7 @@ This extension is designed to bring new quality indicator aside existing ones.
 
 This extension is compatible with:
 
-* 8.1.x out-of-the-box \(AIP release used for the tests\)
-* 8.0.x after changing the nuspec file \(there is no reason the extension would not work but it was not tested\)
-* 7.x.x after changing the nuspec file \(there is no reason the extension would not work but it was not tested\)
+* 8.0.x 
 
 # Supported DBMS servers
 
@@ -77,10 +75,10 @@ Please see:  [Extension Link Installation](http://doc.castsoftware.com/display/D
 The installation steps are the following:
 
 * download the extension through the CAST Extension Downloader using the https://extend.castsoftware.com:443/labs download server
-* open Server Manager 8.1+
+* open Server Manager
 * select the existing set of databases to update \/ install a new set of databases
 * manage extensions of the existing set of database \/ follow the installation wizard up to the manage extension pane
-* select _com.castsoftware.labs.mips-redux.2.0.0_
+* select _com.castsoftware.labs.mips-redux_
 * run the update \/ the installation  
 * open CAST Management Studio
 * import the Assessment Model from the Dashboard Service processed in steps \#3 to \#6 above; this is a _Mandatory_ step to start computing the new indicator, one MUST import and use the Assessment Model from the Dashboard that was updated with the extension
