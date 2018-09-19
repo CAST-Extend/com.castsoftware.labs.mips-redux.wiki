@@ -54,7 +54,7 @@ This extension is designed to bring new quality indicator aside existing ones.
 
 This extension is compatible with:
 
-* 8.0.x 
+* 8.3.x 
 
 # Supported DBMS servers
 
